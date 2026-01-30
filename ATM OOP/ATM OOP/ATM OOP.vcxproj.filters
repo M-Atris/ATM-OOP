@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\Libs">
+      <UniqueIdentifier>{45baa58c-4d71-4d7c-b5b3-4520c1acd6d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Core">
+      <UniqueIdentifier>{929bfe8c-d714-471c-bd6e-f04ed5c738b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Screens">
+      <UniqueIdentifier>{16026a59-a7ef-4bea-85e8-44fb3cf2dee6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Screens\Main">
+      <UniqueIdentifier>{0afea573-a883-44cc-8eb6-e90bfe7fa389}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Global">
+      <UniqueIdentifier>{4f153830-c923-4603-b5d5-c1b5dd07c831}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Screens\Menus">
+      <UniqueIdentifier>{ace633dc-c97d-4c38-a98e-c01644b27f86}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ATM OOP.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\..\..\..\Courses\c++\11\c++_C11\c++_C11\Libs\clsCrypt.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\Courses\c++\11\c++_C11\c++_C11\Libs\clsDate.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\Courses\c++\11\c++_C11\c++_C11\Libs\clsInputValidation.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\Courses\c++\11\c++_C11\c++_C11\Libs\clsPeriod.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\Courses\c++\11\c++_C11\c++_C11\Libs\clsString.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\Courses\c++\11\c++_C11\c++_C11\Libs\clsTime.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\Courses\c++\11\c++_C11\c++_C11\Libs\clsUtility.h">
+      <Filter>Header Files\Libs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\..\..\Courses\c++\11\c++_C11\c++_C11\Libs\clsPerson.h">
+      <Filter>Header Files\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="clsClient.h">
+      <Filter>Header Files\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="clsLoginScreen.h">
+      <Filter>Header Files\Screens\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="CurrentClient.h">
+      <Filter>Header Files\Global</Filter>
+    </ClInclude>
+    <ClInclude Include="clsMainMenuScreen.h">
+      <Filter>Header Files\Screens\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="clsCheckBalanceScreen.h">
+      <Filter>Header Files\Screens\Menus</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDepositScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

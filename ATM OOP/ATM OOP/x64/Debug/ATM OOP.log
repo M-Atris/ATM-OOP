@@ -1,0 +1,31 @@
+﻿  ATM OOP.cpp
+E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\ATM OOP\clsString.h(98,27): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ATM%20OOP.cpp')
+  
+E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\ATM OOP\clsString.h(294,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ATM%20OOP.cpp')
+  
+E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\ATM OOP\clsString.h(322,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ATM%20OOP.cpp')
+  
+E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\ATM OOP\clsString.h(362,16): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ATM%20OOP.cpp')
+  
+E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\ATM OOP\clsString.h(441,13): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ATM%20OOP.cpp')
+  
+E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\ATM OOP\clsString.h(446,18): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ATM%20OOP.cpp')
+  
+E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\ATM OOP\clsInputValidation.h(32,3): warning C4984: 'if constexpr' is a C++17 language extension
+  (compiling source file 'ATM%20OOP.cpp')
+      E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\ATM OOP\clsInputValidation.h(27,11):
+      This diagnostic occurred in the compiler generated function 'T clsInputValidation::ReadNumber(std::string)'
+  
+E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\ATM OOP\clsInputValidation.h(43,8): warning C4984: 'if constexpr' is a C++17 language extension
+  (compiling source file 'ATM%20OOP.cpp')
+      E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\ATM OOP\clsInputValidation.h(27,11):
+      This diagnostic occurred in the compiler generated function 'T clsInputValidation::ReadNumber(std::string)'
+  
+E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\ATM OOP\clsUtility.h(47,1): warning C4715: 'clsUtility::ColorText': not all control paths return a value
+  ATM OOP.vcxproj -> E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\x64\Debug\ATM OOP.exe
