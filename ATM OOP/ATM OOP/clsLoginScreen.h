@@ -4,6 +4,7 @@
 #include "clsScreen.h"
 #include "clsUtility.h"
 #include "clsMainMenuScreen.h"
+#include "ATMBalance.h"
 
 class clsLoginScreen : protected clsScreen
 {
@@ -44,10 +45,18 @@ class clsLoginScreen : protected clsScreen
 
 	}
 
+	static int SetATM_Balance()
+	{
+		srand((unsigned)time(0));
+		return (clsUtility::RandomNumber(200, 4000)) * 5;
+
+	}
+
 public:
 
 	static void ShowLoginScreen()
 	{
+		ATM_Balance = SetATM_Balance();
 		while(true)
 		{
 			system("cls");

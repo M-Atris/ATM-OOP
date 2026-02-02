@@ -27,5 +27,8 @@ E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\ATM OOP\clsInputValidation.h(43
       E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\ATM OOP\clsInputValidation.h(27,11):
       This diagnostic occurred in the compiler generated function 'T clsInputValidation::ReadNumber(std::string)'
   
+E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\ATM OOP\clsDepositScreen.h(26,19): warning C4244: '+=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'ATM%20OOP.cpp')
+  
 E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\ATM OOP\clsUtility.h(47,1): warning C4715: 'clsUtility::ColorText': not all control paths return a value
   ATM OOP.vcxproj -> E:\Marwan\My projects\c++\Github\ATM-OOP\ATM OOP\x64\Debug\ATM OOP.exe

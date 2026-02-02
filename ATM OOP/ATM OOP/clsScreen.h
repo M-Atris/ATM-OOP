@@ -5,6 +5,8 @@
 #include "clsDate.h"
 #include "clsClient.h"
 #include "CurrentClient.h"
+#include "ATMBalance.h"
+#include <iomanip>
 
 using namespace std;
 
@@ -16,6 +18,12 @@ private:
         clsDate Date;
         return Date.DateToString();
     }
+
+    static string _ATM_Balance()
+    {
+        return to_string(ATM_Balance);
+    }
+
 
     static string _PrintCurrentClientName()
     {
@@ -52,16 +60,17 @@ protected:
     
 	static void _DrawScreenHeader(string Title, string SubTitle = "",clsUtility::enColor Color = clsUtility::enBLUE, clsUtility::enColor Color2 = clsUtility::enMAGENTA)
 	{
-        cout << clsUtility::ColorTextBlock(Color, Color2, "|", string(118, '-'), "|");
-        cout << "                                        " << Title << "\n";
+        cout << clsUtility::ColorTextBlock(Color, Color2, "|", string(118, '-'), "|") << endl;
+        cout << "                                        " << Title <<  endl;
         
         if (SubTitle != "")
         {
             cout << "\t\t\t\t\t\t  " << SubTitle << endl;
         }
-        cout << clsUtility::ColorTextBlock(Color, Color2, "|", string(118, '-'), "|");
-        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << "Client : " << _PrintCurrentClientName() << endl;
-        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << "Date   : " << _PrintDate() << endl;
+        cout << clsUtility::ColorTextBlock(Color, Color2, "|", string(118, '-'), "|") << endl;
+        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << left << setw(45) << "Client : " + _PrintCurrentClientName();
+        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << left << setw(50) << "Date   : " + _PrintDate() ;
+        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << left << setw(45) << "ATM Balance   : " + clsUtility::ColorText(clsUtility::enGREEN, _ATM_Balance()) << endl;
         cout << clsUtility::ColorTextBlock(Color, Color2, "|", string(118, '-'), "|") << endl;
 
 	}

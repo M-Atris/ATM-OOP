@@ -4,7 +4,7 @@
 #include "clsUtility.h"
 #include "clsInputValidation.h"
 #include "CurrentClient.h"
-
+#include "ATMBalance.h"
 
 
 class clsDepositScreen : protected clsScreen
@@ -23,6 +23,7 @@ class clsDepositScreen : protected clsScreen
 
 			cout << "\nBalance before deposit : " <<  clsUtility::ColorText(clsUtility::enGREEN, "$" + to_string(Amount))<< endl;
 			CurrentClint.Deposit(Amount);
+			ATM_Balance += Amount;
 			cout << "\nBalance Aftre deposit : " << clsUtility::ColorText(clsUtility::enGREEN, "$" + to_string(CurrentClint.AccountBalance)) << endl;
 		}
 		else

@@ -134,6 +134,7 @@
     <ClInclude Include="..\..\..\..\..\..\Courses\c++\11\c++_C11\c++_C11\Libs\clsString.h" />
     <ClInclude Include="..\..\..\..\..\..\Courses\c++\11\c++_C11\c++_C11\Libs\clsTime.h" />
     <ClInclude Include="..\..\..\..\..\..\Courses\c++\11\c++_C11\c++_C11\Libs\clsUtility.h" />
+    <ClInclude Include="ATMBalance.h" />
     <ClInclude Include="clsCheckBalanceScreen.h" />
     <ClInclude Include="clsClient.h" />
     <ClInclude Include="clsDepositScreen.h" />

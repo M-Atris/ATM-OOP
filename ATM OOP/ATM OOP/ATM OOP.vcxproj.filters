@@ -77,8 +77,11 @@
     <ClInclude Include="clsCheckBalanceScreen.h">
       <Filter>Header Files\Screens\Menus</Filter>
     </ClInclude>
+    <ClInclude Include="ATMBalance.h">
+      <Filter>Header Files\Global</Filter>
+    </ClInclude>
     <ClInclude Include="clsDepositScreen.h">
-      <Filter>Header Files</Filter>
+      <Filter>Header Files\Screens\Menus</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

@@ -43,6 +43,7 @@ class clsMainMenuScreen : protected clsScreen
     {
         clsDepositScreen::ShowDepositScreen();
 
+
     }
 
     static void _CheckBalance()

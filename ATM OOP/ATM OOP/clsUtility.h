@@ -71,9 +71,11 @@ public:
 
     static void Srand()
     {
-        srand((unsigned)time(NULL));
+        srand((unsigned)time(0));
     }
 
+
+    
     static int RandomNumber(int From, int To)
     {
         int randNum = rand() % (To - From + 1) + From;
@@ -354,5 +356,4 @@ public:
     {
         return num >= from && num <= to;
     }
-
 };
