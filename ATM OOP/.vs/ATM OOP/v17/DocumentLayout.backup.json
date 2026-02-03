@@ -7,55 +7,43 @@
       "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\clsMainMenuScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsDepositScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\clsDepositScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsLoginScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\clsLoginScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\MARWAN\\MY PROJECTS\\C\u002B\u002B\\GITHUB\\ATM-OOP\\ATM OOP\\ATM OOP\\CLSSCREEN.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\CLSSCREEN.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\ATMBalance.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\ATMBalance.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\MARWAN\\MY PROJECTS\\C\u002B\u002B\\GITHUB\\ATM-OOP\\ATM OOP\\ATM OOP\\CLSUTILITY.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\CLSUTILITY.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\ATM OOP.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\ATM OOP.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsCheckBalanceScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\clsCheckBalanceScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsDepositScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\clsDepositScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsNormalWithdrawScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\clsNormalWithdrawScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsQuickWithdrawScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\clsQuickWithdrawScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\clsScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsReceipt.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\clsReceipt.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsClient.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\clsClient.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\CLSINPUTVALIDATION.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\CLSINPUTVALIDATION.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\CLSUTILITY.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\CLSUTILITY.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsUtility.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\CLSTIME.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|solutionrelative:ATM OOP\\CLSTIME.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsPerson.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsTime.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsDate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|E:\\Marwan\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsInputValidation.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{8E53E048-12AB-42E7-9796-A381D0649717}|ATM OOP\\ATM OOP.vcxproj|C:\\PROGRAM FILES (X86)\\WINDOWS KITS\\10\\INCLUDE\\10.0.26100.0\\UCRT\\TIME.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -65,7 +53,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Bookmark",
@@ -73,92 +61,112 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "clsReceipt.h",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsReceipt.h",
+              "RelativeDocumentMoniker": "ATM OOP\\clsReceipt.h",
+              "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsReceipt.h",
+              "RelativeToolTip": "ATM OOP\\clsReceipt.h",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T14:18:46.885Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "clsLoginScreen.h",
-              "DocumentMoniker": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsLoginScreen.h",
-              "RelativeDocumentMoniker": "ATM OOP\\clsLoginScreen.h",
-              "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsLoginScreen.h",
-              "RelativeToolTip": "ATM OOP\\clsLoginScreen.h",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAADsAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-31T09:14:08.263Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "clsScreen.h",
-              "DocumentMoniker": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsScreen.h",
-              "RelativeDocumentMoniker": "ATM OOP\\clsScreen.h",
-              "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsScreen.h",
-              "RelativeToolTip": "ATM OOP\\clsScreen.h",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-31T08:54:17.986Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "clsUtility.h",
-              "DocumentMoniker": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsUtility.h",
-              "RelativeDocumentMoniker": "ATM OOP\\clsUtility.h",
-              "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsUtility.h",
-              "RelativeToolTip": "ATM OOP\\clsUtility.h",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAqwEwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-31T08:47:15.2Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ATMBalance.h",
-              "DocumentMoniker": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\ATMBalance.h",
-              "RelativeDocumentMoniker": "ATM OOP\\ATMBalance.h",
-              "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\ATMBalance.h",
-              "RelativeToolTip": "ATM OOP\\ATMBalance.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-31T08:45:31.65Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "clsInputValidation.h",
-              "DocumentMoniker": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsInputValidation.h",
-              "RelativeDocumentMoniker": "ATM OOP\\clsInputValidation.h",
-              "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsInputValidation.h",
-              "RelativeToolTip": "ATM OOP\\clsInputValidation.h",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAYwD4AAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-30T22:49:39.916Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "clsDepositScreen.h",
               "DocumentMoniker": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsDepositScreen.h",
               "RelativeDocumentMoniker": "ATM OOP\\clsDepositScreen.h",
               "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsDepositScreen.h",
               "RelativeToolTip": "ATM OOP\\clsDepositScreen.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACMAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-01-30T22:43:32.423Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "clsCheckBalanceScreen.h",
-              "DocumentMoniker": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsCheckBalanceScreen.h",
-              "RelativeDocumentMoniker": "ATM OOP\\clsCheckBalanceScreen.h",
-              "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsCheckBalanceScreen.h",
-              "RelativeToolTip": "ATM OOP\\clsCheckBalanceScreen.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAB6AAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "clsQuickWithdrawScreen.h",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsQuickWithdrawScreen.h",
+              "RelativeDocumentMoniker": "ATM OOP\\clsQuickWithdrawScreen.h",
+              "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsQuickWithdrawScreen.h",
+              "RelativeToolTip": "ATM OOP\\clsQuickWithdrawScreen.h",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowGcAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-30T22:17:17.984Z"
+              "WhenOpened": "2026-02-02T08:09:16.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "clsNormalWithdrawScreen.h",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsNormalWithdrawScreen.h",
+              "RelativeDocumentMoniker": "ATM OOP\\clsNormalWithdrawScreen.h",
+              "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsNormalWithdrawScreen.h",
+              "RelativeToolTip": "ATM OOP\\clsNormalWithdrawScreen.h",
+              "ViewState": "AgIAACoAAAAAAAAAAAAswDsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T09:13:15.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "clsClient.h",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsClient.h",
+              "RelativeDocumentMoniker": "ATM OOP\\clsClient.h",
+              "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsClient.h",
+              "RelativeToolTip": "ATM OOP\\clsClient.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAFYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T10:08:04.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "clsScreen.h",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsScreen.h",
+              "RelativeDocumentMoniker": "ATM OOP\\clsScreen.h",
+              "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsScreen.h",
+              "RelativeToolTip": "ATM OOP\\clsScreen.h",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAAEoAAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T09:46:37.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "clsUtility.h",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsUtility.h",
+              "RelativeDocumentMoniker": "ATM OOP\\clsUtility.h",
+              "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsUtility.h",
+              "RelativeToolTip": "ATM OOP\\clsUtility.h",
+              "ViewState": "AgIAABIAAAAAAAAAAAAtwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T10:15:34.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "clsTime.h",
+              "DocumentMoniker": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsTime.h",
+              "RelativeDocumentMoniker": "ATM OOP\\clsTime.h",
+              "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsTime.h",
+              "RelativeToolTip": "ATM OOP\\clsTime.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T09:58:58.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "time.h",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\time.h",
+              "ToolTip": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\time.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-02T09:58:40.79Z"
             },
             {
               "$type": "Document",
@@ -168,92 +176,20 @@
               "RelativeDocumentMoniker": "ATM OOP\\clsMainMenuScreen.h",
               "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsMainMenuScreen.h",
               "RelativeToolTip": "ATM OOP\\clsMainMenuScreen.h",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACgAAAAAAAAAAAAswG0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-01-30T21:48:33.353Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "clsClient.h",
-              "DocumentMoniker": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsClient.h",
-              "RelativeDocumentMoniker": "ATM OOP\\clsClient.h",
-              "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\clsClient.h",
-              "RelativeToolTip": "ATM OOP\\clsClient.h",
-              "ViewState": "AgIAAIgAAAAAAAAAAAAYwEsAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-30T20:02:09.184Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "clsUtility.h",
-              "DocumentMoniker": "E:\\Marwan\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsUtility.h",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsUtility.h",
-              "ToolTip": "E:\\Marwan\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsUtility.h",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsUtility.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-30T19:59:13.191Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "clsTime.h",
-              "DocumentMoniker": "E:\\Marwan\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsTime.h",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsTime.h",
-              "ToolTip": "E:\\Marwan\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsTime.h",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsTime.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-30T19:59:12.513Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "clsPerson.h",
-              "DocumentMoniker": "E:\\Marwan\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsPerson.h",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsPerson.h",
-              "ToolTip": "E:\\Marwan\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsPerson.h",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsPerson.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-30T19:59:06.355Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "clsInputValidation.h",
-              "DocumentMoniker": "E:\\Marwan\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsInputValidation.h",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsInputValidation.h",
-              "ToolTip": "E:\\Marwan\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsInputValidation.h",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsInputValidation.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-30T19:59:05.66Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "clsDate.h",
-              "DocumentMoniker": "E:\\Marwan\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsDate.h",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsDate.h",
-              "ToolTip": "E:\\Marwan\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsDate.h",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\Courses\\c\u002B\u002B\\11\\c\u002B\u002B_C11\\c\u002B\u002B_C11\\Libs\\clsDate.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-30T19:59:04.948Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "ATM OOP.cpp",
               "DocumentMoniker": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\ATM OOP.cpp",
               "RelativeDocumentMoniker": "ATM OOP\\ATM OOP.cpp",
               "ToolTip": "E:\\Marwan\\My projects\\c\u002B\u002B\\Github\\ATM-OOP\\ATM OOP\\ATM OOP\\ATM OOP.cpp",
               "RelativeToolTip": "ATM OOP\\ATM OOP.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-01-30T19:57:08.659Z",
               "EditorCaption": ""

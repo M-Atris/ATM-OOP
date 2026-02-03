@@ -7,6 +7,7 @@
 #include "CurrentClient.h"
 #include "ATMBalance.h"
 #include <iomanip>
+#include "clsTime.h"
 
 using namespace std;
 
@@ -24,10 +25,22 @@ private:
         return to_string(ATM_Balance);
     }
 
-
     static string _PrintCurrentClientName()
     {
         return CurrentClint.FullName();
+    }
+
+    static string _PrintCurrentAccountNumber()
+    {
+        return CurrentClint.AccountNumber;
+    }
+
+    static string _Statuse(bool St)
+    {
+        if (St)
+            return "Success";
+
+        return "Failed";
     }
 
 protected:
@@ -57,7 +70,24 @@ protected:
         cout << "\n" << clsUtility::ColorTextBlock(clsUtility::enRED, clsUtility::enMAGENTA, "|", string(21, '-'), "|\n\n");
     }
 
-    
+    static void _Receipt(int Amount, string Type,bool Suc)
+    {
+        cout << clsUtility::ColorTextBlock(clsUtility::enBLUE,clsUtility::enMAGENTA , "|", string(40, '-'), "|") << endl;
+        cout << "\t\tATM Receipt\n";
+        cout << clsUtility::ColorTextBlock(clsUtility::enBLUE,clsUtility::enMAGENTA , "|", string(40, '-'), "|") << endl;
+        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << "Account Number    : " << _PrintCurrentAccountNumber() << endl;
+        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << "Client            : " << _PrintCurrentClientName() << endl;
+        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << "Date              : " << _PrintDate() << endl;
+        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << "Time              : " << clsTime::Time() << endl;
+        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << "Amount            : " <<  Amount << endl;
+        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << "Balance           : " <<  CurrentClint.AccountBalance << endl;
+        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << "Type              : " <<  Type << endl;
+        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << "Status            : " << _Statuse(Suc) << endl;
+        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << "Transaction ID    : " << CurrentClint.GetTransactionID() << endl;
+        cout << clsUtility::ColorTextBlock(clsUtility::enBLUE, clsUtility::enMAGENTA, "|", string(40, '-'), "|") << endl << endl;
+    }
+
+
 	static void _DrawScreenHeader(string Title, string SubTitle = "",clsUtility::enColor Color = clsUtility::enBLUE, clsUtility::enColor Color2 = clsUtility::enMAGENTA)
 	{
         cout << clsUtility::ColorTextBlock(Color, Color2, "|", string(118, '-'), "|") << endl;
@@ -69,8 +99,8 @@ protected:
         }
         cout << clsUtility::ColorTextBlock(Color, Color2, "|", string(118, '-'), "|") << endl;
         cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << left << setw(45) << "Client : " + _PrintCurrentClientName();
-        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << left << setw(50) << "Date   : " + _PrintDate() ;
-        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << left << setw(45) << "ATM Balance   : " + clsUtility::ColorText(clsUtility::enGREEN, _ATM_Balance()) << endl;
+        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << left << setw(50) << "Date : " + _PrintDate() ;
+        cout << clsUtility::ColorText(clsUtility::enMAGENTA, ">") << left << setw(45) << "ATM Balance : " + clsUtility::ColorText(clsUtility::enGREEN, _ATM_Balance()) << endl;
         cout << clsUtility::ColorTextBlock(Color, Color2, "|", string(118, '-'), "|") << endl;
 
 	}

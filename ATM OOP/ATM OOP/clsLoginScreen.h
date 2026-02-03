@@ -34,7 +34,6 @@ class clsLoginScreen : protected clsScreen
 
 		if(LoginFaildCount != 0)
 		{
-			cout << clsUtility::ColorText(clsUtility::enGREEN, "Login\n");
 			clsMainMenuScreen::ShowMainMenuScreen();
 			return true;
 		}

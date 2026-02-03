@@ -5,6 +5,8 @@
 #include "clsUtility.h"
 #include "clsCheckBalanceScreen.h"
 #include "clsDepositScreen.h"
+#include "clsQuickWithdrawScreen.h"
+#include "clsNormalWithdrawScreen.h"
 
 class clsMainMenuScreen : protected clsScreen
 {
@@ -29,14 +31,12 @@ class clsMainMenuScreen : protected clsScreen
 
     static void _QuickWithdraw()
     {
-        system("cls");
-        cout << "Quik will be here\n";
+        clsQuickWithdrawScreen::ShowQuickWithdrawScreen();
     }
 
     static void _NormalWithdraw()
     {
-        system("cls");
-        cout << "NormalWithdraw will be here\n";
+        clsNormalWithdrawScreen::ShowNormalWithdrawScreen();
     }
 
     static void _Deposit()
@@ -87,7 +87,7 @@ public:
         do
         {
             system("cls");
-            _DrawScreenHeader("\t\tATM Main Screen");
+            _DrawScreenHeader("\t\tATM Main Screen\n");
 
             cout << "\n\n";
             cout << clsUtility::ColorTextBlock(clsUtility::enBLUE, clsUtility::enMAGENTA, "|", string(118, '='), "|");

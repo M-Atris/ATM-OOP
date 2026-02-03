@@ -83,5 +83,17 @@
     <ClInclude Include="clsDepositScreen.h">
       <Filter>Header Files\Screens\Menus</Filter>
     </ClInclude>
+    <ClInclude Include="clsQuickWithdrawScreen.h">
+      <Filter>Header Files\Screens\Menus</Filter>
+    </ClInclude>
+    <ClInclude Include="clsNormalWithdrawScreen.h">
+      <Filter>Header Files\Screens\Menus</Filter>
+    </ClInclude>
+    <ClInclude Include="clsScreen.h">
+      <Filter>Header Files\Screens\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="clsReceipt.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

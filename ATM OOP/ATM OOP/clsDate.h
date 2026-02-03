@@ -1050,7 +1050,10 @@ public:
         return DateToString(clsDate()) + " - " + clsTime::Time();
     }
 
-
+    static string GetDate()
+    {
+        return DateToString(clsDate());
+    }
 
 
 };

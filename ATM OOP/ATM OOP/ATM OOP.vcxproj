@@ -140,6 +140,10 @@
     <ClInclude Include="clsDepositScreen.h" />
     <ClInclude Include="clsLoginScreen.h" />
     <ClInclude Include="clsMainMenuScreen.h" />
+    <ClInclude Include="clsNormalWithdrawScreen.h" />
+    <ClInclude Include="clsQuickWithdrawScreen.h" />
+    <ClInclude Include="clsReceipt.h" />
+    <ClInclude Include="clsScreen.h" />
     <ClInclude Include="CurrentClient.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

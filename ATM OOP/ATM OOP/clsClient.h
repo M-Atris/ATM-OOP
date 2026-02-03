@@ -12,28 +12,30 @@ class clsClient : public clsPerson
 	string _AccountNumber;
 	string _PinCode;
 	double _AccountBalance;
+	short _TransactionID;
 
 	static clsClient _GetEmptyClientObject()
 	{
-		return clsClient("", "", "", "", "", "", 0);
+		return clsClient("", "", "", "", "", "", 0,0);
 	}
 
 	static clsClient  _ConvertClientRecoredToObject(string Line, string Seperetot = "#//#")
 	{
 		vector <string> vClDate;
 		vClDate = clsString::Split(Line,Seperetot);
-		return clsClient(vClDate[0], vClDate[1], vClDate[2], vClDate[3], vClDate[4], vClDate[5],stod(vClDate[6]));
+		return clsClient(vClDate[0], vClDate[1], vClDate[2], vClDate[3], vClDate[4], vClDate[5],stod(vClDate[6]),stoi(vClDate[7]));
 	}
 
 	static string _ConverClientObjectToRecorde(clsClient Client, string Seperetot = "#//#")
 	{
-		return Client.FirstName     + Seperetot     + 
-			   Client.LastName      + Seperetot     +
-			   Client.Email         + Seperetot     +
-			   Client.Phone         + Seperetot     +
-			   Client.AccountNumber + Seperetot     + 
-			   Client.PinCode       + Seperetot     + 
-			   to_string(Client.AccountBalance);
+		return Client.FirstName					+ Seperetot + 
+			   Client.LastName					+ Seperetot +
+			   Client.Email						+ Seperetot +
+			   Client.Phone						+ Seperetot +
+			   Client.AccountNumber				+ Seperetot + 
+			   Client.PinCode					+ Seperetot + 
+			   to_string(Client.AccountBalance) + Seperetot + 
+			   to_string(Client.GetTransactionID());
 	}
 
 	static vector <clsClient>  _LoadClientsDateFromFile()
@@ -86,12 +88,13 @@ class clsClient : public clsPerson
 
 public:
 
-	clsClient(string FirstName,string LastName,string Email,string Phone,string AccountNumber,string PinCode,double AccountBalance)
+	clsClient(string FirstName,string LastName,string Email,string Phone,string AccountNumber,string PinCode,double AccountBalance,short TransactionID)
 		    : clsPerson(FirstName, LastName, Email, Phone)
 	{
 		_AccountNumber = AccountNumber;
 		_PinCode = PinCode;
 		_AccountBalance = AccountBalance;
+		_TransactionID = TransactionID;
 	}
 
 
@@ -125,7 +128,19 @@ public:
 	}
 	_declspec(property(get = GetAccountBalance, put = SetAccountBalance)) double AccountBalance;
 
+	short GetTransactionID()
+	{
+		return _TransactionID;
+	}
+
 	///////////////////////////////////////////////////////////////////////////////////////
+
+	void AddTransactionID()
+	{
+		_TransactionID++;
+		_Save();
+
+	}
 
 	bool IsEmpty()
 	{
